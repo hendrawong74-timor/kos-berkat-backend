@@ -13,7 +13,7 @@ const app = express();
 app.use(cors({
   origin: [
     'http://localhost:3000',
-    'https://kos-berkat.vercel.app',  // Ganti dengan URL Vercel kamu nanti
+    'https://kos-berkat-frontend.vercel.app/',  // Ganti dengan URL Vercel kamu nanti
     /\.vercel\.app$/
   ],
   credentials: true
